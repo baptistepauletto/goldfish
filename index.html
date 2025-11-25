@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Goldfish Bowl</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="room">
+        <div class="wall">
+            <div class="window">
+                <div class="window-frame">
+                    <div class="window-pane">
+                        <div class="sky" id="sky">
+                            <div class="sun" id="sun"></div>
+                            <div class="clouds" id="clouds">
+                                <div class="cloud cloud-1"></div>
+                                <div class="cloud cloud-2"></div>
+                                <div class="cloud cloud-3"></div>
+                            </div>
+                            <div class="rain" id="rain"></div>
+                            <div class="snow" id="snow"></div>
+                        </div>
+                    </div>
+                    <div class="window-divider-h"></div>
+                    <div class="window-divider-v"></div>
+                </div>
+                <div class="window-sill"></div>
+            </div>
+            <div class="picture-frame">
+                <div class="picture"></div>
+            </div>
+        </div>
+        <div class="table">
+            <div class="table-surface"></div>
+            <div class="table-front"></div>
+        </div>
+        <div class="bowl-container">
+            <canvas id="fishbowl"></canvas>
+        </div>
+        <div class="controls">
+            <button id="addFish" title="Add Fish">🐟</button>
+            <button id="feedFish" title="Feed Fish">🍞</button>
+            <button id="scatterFish" title="Scatter Fish">👋</button>
+        </div>
+        <div class="instructions">
+            <p>Click buttons to interact • Click bowl to scatter fish</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
